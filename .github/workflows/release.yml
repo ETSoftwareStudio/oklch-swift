@@ -22,7 +22,7 @@ jobs:
       actions: write
     steps:
       - id: release
-        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
+        uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5.0.3
       # The release PR gets no pull_request runs (GITHUB_TOKEN), so start its required checks.
       - name: Run the required checks on the release PR
         if: steps.release.outputs.prs_created == 'true'
